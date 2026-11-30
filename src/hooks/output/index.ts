@@ -38,6 +38,7 @@ export type HookOutput = {
   FileChanged: FileChangedHookOutput;
   DirectoryAdded: CommonHookOutputs;
   MessageDisplay: MessageDisplayHookOutput;
+  PreSkillShellCommand: PreSkillShellCommandHookOutput;
 
   ConfigChange: CommonHookOutputs;
   InstructionsLoaded: CommonHookOutputs;
@@ -470,5 +471,16 @@ interface MessageDisplayHookOutput extends CommonHookOutputs {
      * Text displayed in place of the delta. Omit (or return the delta unchanged) to display the original.
      */
     displayContent?: string;
+  };
+}
+
+interface PreSkillShellCommandHookOutput extends CommonHookOutputs {
+  hookSpecificOutput?: {
+    hookEventName: "PreSkillShellCommand";
+    /** Allow runs the command unless another hook refuses it; deny, ask and defer prevent it from running. */
+    permissionDecision?: "allow" | "ask" | "deny" | "defer";
+    permissionDecisionReason?: string;
+    /** Never applied; any value prevents the command from running. */
+    updatedInput?: Record<string, unknown>;
   };
 }
