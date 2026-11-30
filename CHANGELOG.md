@@ -1,5 +1,40 @@
 # Changelog
 
+## 2.1.332
+
+### &nbsp;&nbsp;&nbsp;Bug Fixes
+
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.281 to 0.3.283 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/457 [<samp>(d74be)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/d74be39)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.283 to 0.3.287 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/463 [<samp>(0e9ac)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/0e9acc8)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.287 to 0.3.292 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/469 [<samp>(1a3f9)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/1a3f9a5)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.292 to 0.3.296 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/475 [<samp>(d92b1)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/d92b160)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.296 to 0.3.300 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/480 [<samp>(6719f)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/6719f2a)
+- Bump actions/create-github-app-token from 3.2.0 to 3.3.0 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/479 [<samp>(37546)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/37546da)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.300 to 0.3.303 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/485 [<samp>(73e8f)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/73e8fbb)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.303 to 0.3.307 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/491 [<samp>(ebcb2)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/ebcb2b3)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.307 to 0.3.310 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/493 [<samp>(98b2b)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/98b2b89)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.310 to 0.3.312 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/498 [<samp>(fd390)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/fd3903d)
+- Bump pkg-pr-new &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/497 [<samp>(e6884)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/e6884f9)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.312 to 0.3.314 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/499 [<samp>(52262)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/5226213)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.314 to 0.3.318 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/503 [<samp>(34b07)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/34b07a3)
+- Bump zod from 4.4.3 to 4.6.7 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/504 [<samp>(a8f46)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/a8f46bc)
+- Bump the dev group across 1 directory with 3 updates &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/502 [<samp>(75a8b)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/75a8bbc)
+- Bump @modelcontextprotocol/sdk from 1.29.0 to 1.32.2 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/505 [<samp>(6d766)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/6d766dd)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.318 to 0.3.319 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/508 [<samp>(d2285)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/d2285b7)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.319 to 0.3.322 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/510 [<samp>(b1ddb)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/b1ddb3f)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.322 to 0.3.323 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/511 [<samp>(fa881)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/fa88119)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.323 to 0.3.325 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/513 [<samp>(40c9d)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/40c9db6)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.325 to 0.3.326 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/514 [<samp>(05b66)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/05b6659)
+- Bump the dev group across 1 directory with 3 updates &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/518 [<samp>(dbf7a)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/dbf7a5e)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.326 to 0.3.330 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/521 [<samp>(c2ebf)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/c2ebf88)
+- Bump actions/create-github-app-token from 3.3.0 to 3.4.0 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/519 [<samp>(ebe60)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/ebe6044)
+- Bump the dev group across 1 directory with 3 updates &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/525 [<samp>(39046)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/39046f6)
+- Bump @types/node &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/526 [<samp>(dcedb)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/dcedb6c)
+- Update to parity with Claude Code v2.1.332 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/523 [<samp>(c7feb)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/c7febf3)
+- **deps**: Update vite-plus to 1.6.0 for GHSA-p4f5-76q4-ffq7 &nbsp;-&nbsp; by **sushichan044** and **Claude Sonnet 5.5** in https://github.com/sushichan044/cc-hooks-ts/issues/515 [<samp>(acf11)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/acf11b7)
+
+##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/sushichan044/cc-hooks-ts/compare/2.1.281...2.1.332)
+
 ## 2.1.281
 
 ### &nbsp;&nbsp;&nbsp;Bug Fixes
