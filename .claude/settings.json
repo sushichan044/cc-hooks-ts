@@ -341,6 +341,16 @@
           }
         ]
       }
+    ],
+    "PreSkillShellCommand": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "node scripts/log-hook-event.ts PreSkillShellCommand"
+          }
+        ]
+      }
     ]
   }
 }
