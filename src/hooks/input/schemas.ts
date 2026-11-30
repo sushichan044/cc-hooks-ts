@@ -349,4 +349,13 @@ export const HookInputSchemas = {
     message_id: v.string(),
     turn_id: v.string(),
   }),
+
+  PreSkillShellCommand: buildHookInputSchema("PreSkillShellCommand", {
+    tool_name: v.string(),
+    tool_input: v.object({ command: v.string() }),
+    tool_use_id: v.string(),
+    command_name: v.string(),
+    command_source: v.exactOptional(v.string()),
+    invoked_by: v.picklist(["user", "claude", "other"]),
+  }),
 } as const satisfies Record<SupportedHookEvent, ValibotSchemaLike>;

@@ -39,4 +39,5 @@ export const SUPPORTED_HOOK_EVENTS = [
   "FileChanged",
   "DirectoryAdded",
   "MessageDisplay",
+  "PreSkillShellCommand",
 ] as const satisfies string[];
