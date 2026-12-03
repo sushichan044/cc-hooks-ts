@@ -18,6 +18,8 @@ export type HookOutput = {
 
   Stop: StopHookOutput;
   StopFailure: CommonHookOutputs;
+  /** Interrupt hook output is ignored by Claude Code. */
+  Interrupt: CommonHookOutputs;
 
   SubagentStart: SubagentStartHookOutput;
   SubagentStop: SubagentStopHookOutput;

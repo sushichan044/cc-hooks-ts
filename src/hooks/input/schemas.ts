@@ -177,6 +177,12 @@ export const HookInputSchemas = {
     last_assistant_message: v.exactOptional(v.string()),
   }),
 
+  Interrupt: buildHookInputSchema("Interrupt", {
+    source: v.picklist(["user", "session", "system"]),
+    reason: v.picklist(["stop", "permission_denied", "rewind", "other"]),
+    via: v.exactOptional(v.picklist(["terminal", "client"])),
+  }),
+
   SubagentStart: buildSubagentInputSchema("SubagentStart", {}),
 
   SubagentStop: buildSubagentInputSchema("SubagentStop", {
