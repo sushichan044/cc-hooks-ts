@@ -1,5 +1,15 @@
 # Changelog
 
+## 2.1.335
+
+### &nbsp;&nbsp;&nbsp;Bug Fixes
+
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.332 to 0.3.333 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/527 [<samp>(0601c)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/0601c92)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.333 to 0.3.334 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/530 [<samp>(ca5ce)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/ca5ce52)
+- Update to parity with Claude Code v2.1.335 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/532 [<samp>(63a19)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/63a194b)
+
+##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/sushichan044/cc-hooks-ts/compare/2.1.332...2.1.335)
+
 ## 2.1.332
 
 ### &nbsp;&nbsp;&nbsp;Bug Fixes
