@@ -17,6 +17,7 @@ export const SUPPORTED_HOOK_EVENTS = [
   "SessionEnd",
   "Stop",
   "StopFailure",
+  "Interrupt",
   "SubagentStart",
   "SubagentStop",
   "PreCompact",
