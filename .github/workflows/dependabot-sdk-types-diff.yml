@@ -39,9 +39,7 @@ jobs:
 
       - name: Setup Node.js
         if: contains(steps.metadata.outputs.dependency-names, '@anthropic-ai/claude-agent-sdk')
-        uses: actions/setup-node@820762786026740c76f36085b0efc47a31fe5020 # v7.0.0
-        with:
-          node-version-file: .node-version
+        uses: ./.github/actions/setup-env
 
       - name: Build PR comment body
         id: comment-body
@@ -53,11 +51,18 @@ jobs:
         run: |
           diff_file="$(mktemp)"
 
-          npm --loglevel=error diff \
-            "--diff=${PACKAGE_NAME}@${PREVIOUS_VERSION}" \
-            "--diff=${PACKAGE_NAME}@${NEW_VERSION}" \
-            "**/*.d.ts" \
-            > "${diff_file}"
+          temp_dir="$(mktemp -d)"
+          for version in "${PREVIOUS_VERSION}" "${NEW_VERSION}"; do
+            mkdir -p "${temp_dir}/${version}"
+            tarball_url="$(pnpm view "${PACKAGE_NAME}@${version}" dist.tarball)"
+            curl --fail --silent --show-error --location "${tarball_url}" |
+              tar -xz -C "${temp_dir}/${version}" --wildcards 'package/*.d.ts'
+          done
+
+          diff -ruN "${temp_dir}/${PREVIOUS_VERSION}" "${temp_dir}/${NEW_VERSION}" > "${diff_file}" || status=$?
+          if [[ ${status:-0} -gt 1 ]]; then
+            exit "${status}"
+          fi
 
           COMMENT_FILE="$(mktemp)"
           export COMMENT_FILE
@@ -87,11 +92,11 @@ jobs:
           ];
 
           if (diff.length === 0) {
-            lines.push("No `*.d.ts` changes were returned by `npm diff`.");
+            lines.push("No `*.d.ts` changes were returned by the package comparison.");
           } else {
             lines.push("<details>");
             lines.push(
-              `<summary>npm diff ${packageName}@${previousVersion} -> ${packageName}@${newVersion} (${truncated ? "truncated" : "full"})</summary>`,
+              `<summary>Type diff ${packageName}@${previousVersion} -> ${packageName}@${newVersion} (${truncated ? "truncated" : "full"})</summary>`,
             );
             lines.push("");
             lines.push("```diff");
