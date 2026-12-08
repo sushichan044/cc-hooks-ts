@@ -1,5 +1,18 @@
 # Changelog
 
+## 2.1.337
+
+### &nbsp;&nbsp;&nbsp;Bug Fixes
+
+- Bump tar from 7.5.23 to 7.5.24 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/531 [<samp>(503a2)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/503a286)
+- Bump cross-spawn from 7.0.6 to 7.1.2 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/528 [<samp>(ca12c)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/ca12ca1)
+- Bump pkg-pr-new &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/529 [<samp>(857a7)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/857a748)
+- Bump @anthropic-ai/claude-agent-sdk from 0.3.335 to 0.3.336 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/533 [<samp>(ce0a0)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/ce0a0a5)
+- Update to parity with Claude Code v2.1.337 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/534 [<samp>(2f936)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/2f936fd)
+- Bump minimatch from 11.0.9 to 11.0.10 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/536 [<samp>(76a1a)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/76a1ae4)
+
+##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/sushichan044/cc-hooks-ts/compare/2.1.335...2.1.337)
+
 ## 2.1.335
 
 ### &nbsp;&nbsp;&nbsp;Bug Fixes
