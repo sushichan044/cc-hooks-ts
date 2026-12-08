@@ -60,6 +60,7 @@ export type PermissionUpdate = v.InferOutput<typeof permissionUpdateSchema>;
  * @package
  */
 export const mcpServerProvenanceSchema = v.object({
+  built_in: v.exactOptional(v.literal(true)),
   name: v.string(),
   source: v.string(),
 });
