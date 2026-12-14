@@ -9,6 +9,7 @@ import { mcpServerProvenanceSchema, permissionUpdateSchema } from "../permission
 const baseHookInputSchema = v.object({
   agent_id: v.exactOptional(v.string()),
   agent_type: v.exactOptional(v.string()),
+  context_window: v.exactOptional(v.object({ context_window_size: v.number() })),
   cwd: v.string(),
   effort: v.exactOptional(
     v.object({
@@ -18,6 +19,7 @@ const baseHookInputSchema = v.object({
       ),
     }),
   ),
+  model: v.exactOptional(v.string()),
   permission_mode: v.exactOptional(v.string()),
   prompt_id: v.exactOptional(v.string()),
   session_id: v.string(),

@@ -34,10 +34,12 @@ describe("HookInputs", () => {
       expectTypeOf<HookInput["PreToolUse"]["default"]>().toEqualTypeOf<{
         agent_id?: string;
         agent_type?: string;
+        context_window?: { context_window_size: number };
         cwd: string;
         effort?: { level: AutoComplete<"low" | "medium" | "high" | "xhigh" | "max"> };
         hook_event_name: "PreToolUse";
         mcp_server?: { built_in?: true; name: string; source: string };
+        model?: string;
         permission_mode?: string;
         prompt_id?: string;
         session_id: string;
@@ -64,11 +66,13 @@ describe("HookInputs", () => {
       expectTypeOf<HookInput["PostToolUse"]["default"]>().toEqualTypeOf<{
         agent_id?: string;
         agent_type?: string;
+        context_window?: { context_window_size: number };
         cwd: string;
         duration_ms?: number;
         effort?: { level: AutoComplete<"low" | "medium" | "high" | "xhigh" | "max"> };
         hook_event_name: "PostToolUse";
         mcp_server?: { built_in?: true; name: string; source: string };
+        model?: string;
         permission_mode?: string;
         prompt_id?: string;
         session_id: string;
@@ -100,6 +104,7 @@ describe("HookInputs", () => {
       expectTypeOf<HookInput["PostToolUseFailure"]["default"]>().toEqualTypeOf<{
         agent_id?: string;
         agent_type?: string;
+        context_window?: { context_window_size: number };
         cwd: string;
         duration_ms?: number;
         effort?: { level: AutoComplete<"low" | "medium" | "high" | "xhigh" | "max"> };
@@ -107,6 +112,7 @@ describe("HookInputs", () => {
         hook_event_name: "PostToolUseFailure";
         is_interrupt?: boolean;
         mcp_server?: { built_in?: true; name: string; source: string };
+        model?: string;
         permission_mode?: string;
         prompt_id?: string;
         session_id: string;
@@ -133,10 +139,12 @@ describe("HookInputs", () => {
       expectTypeOf<HookInput["PermissionRequest"]["default"]>().toEqualTypeOf<{
         agent_id?: string;
         agent_type?: string;
+        context_window?: { context_window_size: number };
         cwd: string;
         effort?: { level: AutoComplete<"low" | "medium" | "high" | "xhigh" | "max"> };
         hook_event_name: "PermissionRequest";
         mcp_server?: { built_in?: true; name: string; source: string };
+        model?: string;
         permission_mode?: string;
         permission_suggestions?: PermissionUpdate[];
         prompt_id?: string;
@@ -163,10 +171,12 @@ describe("HookInputs", () => {
       expectTypeOf<HookInput["PermissionDenied"]["default"]>().toEqualTypeOf<{
         agent_id?: string;
         agent_type?: string;
+        context_window?: { context_window_size: number };
         cwd: string;
         effort?: { level: AutoComplete<"low" | "medium" | "high" | "xhigh" | "max"> };
         hook_event_name: "PermissionDenied";
         mcp_server?: { built_in?: true; name: string; source: string };
+        model?: string;
         permission_mode?: string;
         prompt_id?: string;
         reason: string;
