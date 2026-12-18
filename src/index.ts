@@ -59,8 +59,6 @@ import type {
   RemoteTriggerOutput,
   ScheduleWakeupInput,
   ScheduleWakeupOutput,
-  SendFeedbackInput,
-  SendFeedbackOutput,
   ShowOnboardingRolePickerInput,
   ShowOnboardingRolePickerOutput,
   TaskCreateInput,
@@ -261,11 +259,6 @@ export interface ToolSchema {
   ScheduleWakeup: {
     input: ScheduleWakeupInput;
     response: ScheduleWakeupOutput;
-  };
-
-  SendFeedback: {
-    input: SendFeedbackInput;
-    response: SendFeedbackOutput;
   };
 
   ShowOnboardingRolePicker: {

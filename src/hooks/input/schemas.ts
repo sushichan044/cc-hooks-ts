@@ -137,6 +137,15 @@ export const HookInputSchemas = {
   }),
 
   UserPromptSubmit: buildHookInputSchema("UserPromptSubmit", {
+    attachments: v.exactOptional(
+      v.array(
+        v.object({
+          type: v.picklist(["image", "document"]),
+          media_type: v.exactOptional(v.string()),
+          file_path: v.exactOptional(v.string()),
+        }),
+      ),
+    ),
     prompt: v.string(),
     session_title: v.exactOptional(v.string()),
     source: v.exactOptional(
