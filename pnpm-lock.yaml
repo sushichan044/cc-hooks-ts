@@ -228,11 +228,11 @@ importers:
         specifier: 0.3.25
         version: 0.3.25
       release-it:
-        specifier: 21.2.0
-        version: 21.2.0(@types/node@26.6.12)
+        specifier: 21.3.0
+        version: 21.3.0(@types/node@26.6.12)
       release-it-pnpm:
         specifier: 4.6.6
-        version: 4.6.6(release-it@21.2.0(@types/node@26.6.12))
+        version: 4.6.6(release-it@21.3.0(@types/node@26.6.12))
       type-fest:
         specifier: 6.0.3
         version: 6.0.3
@@ -2627,8 +2627,8 @@ packages:
     peerDependencies:
       release-it: ^17.0.0 || ^18.0.0 || ^19.0.0
 
-  release-it@21.2.0:
-    resolution: {integrity: sha512-3VQ4bfHm89eG1dFtlfITE065w2VXysJ7dtMaYvrghV91nG+blpDHWSLx+lcAbY0eQ1pVwy9hRtbShNWhbTv4ow==}
+  release-it@21.3.0:
+    resolution: {integrity: sha512-VxZgLND3X79Hdwpf7IOayKJJO7QYEAcxdFoi3cLeG5x3gLSf6V/wh8XGmg3TQp0eBsBI94uwNmp46svSHFl52g==}
     engines: {node: ^22.22.2 || ^24.15.0 || >=26.0.0}
     hasBin: true
 
@@ -5149,19 +5149,19 @@ snapshots:
 
   readdirp@5.1.1: {}
 
-  release-it-pnpm@4.6.6(release-it@21.2.0(@types/node@26.6.12)):
+  release-it-pnpm@4.6.6(release-it@21.3.0(@types/node@26.6.12)):
     dependencies:
       bumpp: 10.2.3
       changelogithub: 13.16.0
       conventional-changelog-conventionalcommits: 9.1.0
       conventional-recommended-bump: 11.2.0
       kolorist: 1.8.0
-      release-it: 21.2.0(@types/node@26.6.12)
+      release-it: 21.3.0(@types/node@26.6.12)
       semver: 7.8.5
     transitivePeerDependencies:
       - magicast
 
-  release-it@21.2.0(@types/node@26.6.12):
+  release-it@21.3.0(@types/node@26.6.12):
     dependencies:
       '@inquirer/prompts': 8.8.2(@types/node@26.6.12)
       '@octokit/rest': 22.0.1
