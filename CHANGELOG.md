@@ -1,5 +1,14 @@
 # Changelog
 
+## 2.1.352
+
+### &nbsp;&nbsp;&nbsp;Bug Fixes
+
+- Update to parity with Claude Code v2.1.352 &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/547 [<samp>(ba63f)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/ba63fc2)
+- Bump the dev group across 1 directory with 2 updates &nbsp;-&nbsp; in https://github.com/sushichan044/cc-hooks-ts/issues/549 [<samp>(8d1b5)</samp>](https://github.com/sushichan044/cc-hooks-ts/commit/8d1b5af)
+
+##### &nbsp;&nbsp;&nbsp;&nbsp;[View changes on GitHub](https://github.com/sushichan044/cc-hooks-ts/compare/2.1.346...2.1.352)
+
 ## 2.1.346
 
 ### &nbsp;&nbsp;&nbsp;Bug Fixes
