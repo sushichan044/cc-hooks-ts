@@ -52,7 +52,7 @@
     "@virtual-live-lab/tsconfig": "2.1.23",
     "defu": "6.1.7",
     "eslint-plugin-perfectionist": "5.14.0",
-    "pkg-pr-new": "0.0.95",
+    "pkg-pr-new": "0.0.96",
     "publint": "0.3.25",
     "release-it": "21.3.0",
     "release-it-pnpm": "4.6.6",
